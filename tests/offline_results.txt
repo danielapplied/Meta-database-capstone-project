@@ -1,0 +1,12 @@
+test_counts (__main__.DataTests.test_counts) ... ok
+test_financial_reconciliation (__main__.DataTests.test_financial_reconciliation) ... ok
+test_foreign_keys (__main__.DataTests.test_foreign_keys) ... ok
+test_grain (__main__.DataTests.test_grain) ... ok
+test_joined_rows (__main__.DataTests.test_joined_rows) ... ok
+test_keys (__main__.DataTests.test_keys) ... ok
+test_sql_definitions (__main__.DataTests.test_sql_definitions) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.697s
+
+OK

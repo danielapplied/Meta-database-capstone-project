@@ -1,0 +1,73 @@
+MenuID,CuisineName,CourseName,StarterName,DessertName,Drink,Sides
+1,Greek,Greek salad,Falafel,Greek yoghurt,Athens White wine,Tapas
+2,Greek,Greek salad,Flatbread,Greek yoghurt,Athens White wine,Tapas
+3,Greek,Greek salad,Hummus,Greek yoghurt,Athens White wine,Tapas
+4,Greek,Greek salad,Minestrone,Greek yoghurt,Athens White wine,Tapas
+5,Greek,Greek salad,Olives,Greek yoghurt,Athens White wine,Tapas
+6,Greek,Greek salad,Tomato bread,Greek yoghurt,Athens White wine,Tapas
+7,Greek,Kabasa,Falafel,Turkish yoghurt,Ankara White Wine,Meatballs
+8,Greek,Kabasa,Flatbread,Turkish yoghurt,Ankara White Wine,Meatballs
+9,Greek,Kabasa,Hummus,Turkish yoghurt,Ankara White Wine,Meatballs
+10,Greek,Kabasa,Minestrone,Turkish yoghurt,Ankara White Wine,Meatballs
+11,Greek,Kabasa,Olives,Turkish yoghurt,Ankara White Wine,Meatballs
+12,Greek,Kabasa,Tomato bread,Turkish yoghurt,Ankara White Wine,Meatballs
+13,Greek,Pizza,Falafel,Cheesecake,Italian Coffee,Bruschetta
+14,Greek,Pizza,Flatbread,Cheesecake,Italian Coffee,Bruschetta
+15,Greek,Pizza,Hummus,Cheesecake,Italian Coffee,Bruschetta
+16,Greek,Pizza,Minestrone,Cheesecake,Italian Coffee,Bruschetta
+17,Greek,Pizza,Olives,Cheesecake,Italian Coffee,Bruschetta
+18,Greek,Pizza,Tomato bread,Cheesecake,Italian Coffee,Bruschetta
+19,Italian,Bean soup,Falafel,Ice cream,Corfu Red Wine,Potato salad
+20,Italian,Bean soup,Flatbread,Ice cream,Corfu Red Wine,Potato salad
+21,Italian,Bean soup,Hummus,Ice cream,Corfu Red Wine,Potato salad
+22,Italian,Bean soup,Minestrone,Ice cream,Corfu Red Wine,Potato salad
+23,Italian,Bean soup,Olives,Ice cream,Corfu Red Wine,Potato salad
+24,Italian,Bean soup,Tomato bread,Ice cream,Corfu Red Wine,Potato salad
+25,Italian,Carbonara,Falafel,Affogato,Roma Red wine,Focaccia
+26,Italian,Carbonara,Flatbread,Affogato,Roma Red wine,Focaccia
+27,Italian,Carbonara,Hummus,Affogato,Roma Red wine,Focaccia
+28,Italian,Carbonara,Minestrone,Affogato,Roma Red wine,Focaccia
+29,Italian,Carbonara,Olives,Affogato,Roma Red wine,Focaccia
+30,Italian,Carbonara,Tomato bread,Affogato,Roma Red wine,Focaccia
+31,Italian,Greek salad,Falafel,Greek yoghurt,Athens White wine,Tapas
+32,Italian,Greek salad,Flatbread,Greek yoghurt,Athens White wine,Tapas
+33,Italian,Greek salad,Hummus,Greek yoghurt,Athens White wine,Tapas
+34,Italian,Greek salad,Minestrone,Greek yoghurt,Athens White wine,Tapas
+35,Italian,Greek salad,Olives,Greek yoghurt,Athens White wine,Tapas
+36,Italian,Greek salad,Tomato bread,Greek yoghurt,Athens White wine,Tapas
+37,Italian,Kabasa,Falafel,Turkish yoghurt,Ankara White Wine,Meatballs
+38,Italian,Kabasa,Flatbread,Turkish yoghurt,Ankara White Wine,Meatballs
+39,Italian,Kabasa,Hummus,Turkish yoghurt,Ankara White Wine,Meatballs
+40,Italian,Kabasa,Minestrone,Turkish yoghurt,Ankara White Wine,Meatballs
+41,Italian,Kabasa,Olives,Turkish yoghurt,Ankara White Wine,Meatballs
+42,Italian,Kabasa,Tomato bread,Turkish yoghurt,Ankara White Wine,Meatballs
+43,Italian,Pizza,Falafel,Cheesecake,Italian Coffee,Bruschetta
+44,Italian,Pizza,Flatbread,Cheesecake,Italian Coffee,Bruschetta
+45,Italian,Pizza,Hummus,Cheesecake,Italian Coffee,Bruschetta
+46,Italian,Pizza,Minestrone,Cheesecake,Italian Coffee,Bruschetta
+47,Italian,Pizza,Olives,Cheesecake,Italian Coffee,Bruschetta
+48,Italian,Pizza,Tomato bread,Cheesecake,Italian Coffee,Bruschetta
+49,Italian,Shwarma,Falafel,Baklava,Turkish Coffee,Fries
+50,Italian,Shwarma,Flatbread,Baklava,Turkish Coffee,Fries
+51,Italian,Shwarma,Hummus,Baklava,Turkish Coffee,Fries
+52,Italian,Shwarma,Minestrone,Baklava,Turkish Coffee,Fries
+53,Italian,Shwarma,Olives,Baklava,Turkish Coffee,Fries
+54,Italian,Shwarma,Tomato bread,Baklava,Turkish Coffee,Fries
+55,Turkish,Bean soup,Falafel,Ice cream,Corfu Red Wine,Potato salad
+56,Turkish,Bean soup,Flatbread,Ice cream,Corfu Red Wine,Potato salad
+57,Turkish,Bean soup,Hummus,Ice cream,Corfu Red Wine,Potato salad
+58,Turkish,Bean soup,Minestrone,Ice cream,Corfu Red Wine,Potato salad
+59,Turkish,Bean soup,Olives,Ice cream,Corfu Red Wine,Potato salad
+60,Turkish,Bean soup,Tomato bread,Ice cream,Corfu Red Wine,Potato salad
+61,Turkish,Carbonara,Falafel,Affogato,Roma Red wine,Focaccia
+62,Turkish,Carbonara,Flatbread,Affogato,Roma Red wine,Focaccia
+63,Turkish,Carbonara,Hummus,Affogato,Roma Red wine,Focaccia
+64,Turkish,Carbonara,Minestrone,Affogato,Roma Red wine,Focaccia
+65,Turkish,Carbonara,Olives,Affogato,Roma Red wine,Focaccia
+66,Turkish,Carbonara,Tomato bread,Affogato,Roma Red wine,Focaccia
+67,Turkish,Shwarma,Falafel,Baklava,Turkish Coffee,Fries
+68,Turkish,Shwarma,Flatbread,Baklava,Turkish Coffee,Fries
+69,Turkish,Shwarma,Hummus,Baklava,Turkish Coffee,Fries
+70,Turkish,Shwarma,Minestrone,Baklava,Turkish Coffee,Fries
+71,Turkish,Shwarma,Olives,Baklava,Turkish Coffee,Fries
+72,Turkish,Shwarma,Tomato bread,Baklava,Turkish Coffee,Fries

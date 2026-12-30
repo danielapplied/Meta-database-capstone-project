@@ -1,0 +1,18 @@
+digraph Lemon {
+ graph [rankdir=LR, bgcolor="#f4f7f1", pad="0.32", nodesep=".64", ranksep="1.02", fontname="DejaVu Sans", fontsize=22, label="Little Lemon  |  Relational database model", labelloc=t, labeljust=l, fontcolor="#244c3b"];
+ node [shape=plain,fontname="DejaVu Sans"];
+ edge [color="#52786b",penwidth=1.7,arrowsize=.8,fontsize=11,fontname="DejaVu Sans",fontcolor="#244c3b",dir=both,arrowtail=tee,arrowhead=crow];
+ Customers [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" COLOR="#c4d7cb" CELLPADDING="8"><TR><TD BGCOLOR="#244c3b"><FONT COLOR="white"><B>Customers</B></FONT></TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white"><B>PK</B> CustomerID : VARCHAR(20)<BR ALIGN="LEFT"/>CustomerName : VARCHAR(100)<BR ALIGN="LEFT"/>City, Country : VARCHAR(100)<BR ALIGN="LEFT"/>CountryCode : CHAR(2)</TD></TR></TABLE>>];
+ Menu [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" COLOR="#c4d7cb" CELLPADDING="8"><TR><TD BGCOLOR="#244c3b"><FONT COLOR="white"><B>Menu</B></FONT></TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white"><B>PK</B> MenuID : INT<BR ALIGN="LEFT"/>CuisineName, CourseName<BR ALIGN="LEFT"/>StarterName, DessertName<BR ALIGN="LEFT"/>Drink, Sides</TD></TR></TABLE>>];
+ Employees [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" COLOR="#c4d7cb" CELLPADDING="8"><TR><TD BGCOLOR="#244c3b"><FONT COLOR="white"><B>Employees</B></FONT></TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white"><B>PK</B> EmployeeID : INT<BR ALIGN="LEFT"/>EmployeeName : VARCHAR(100)<BR ALIGN="LEFT"/>Role : VARCHAR(100)</TD></TR></TABLE>>];
+ Bookings [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" COLOR="#c4d7cb" CELLPADDING="8"><TR><TD BGCOLOR="#bc9319"><FONT COLOR="#162b23"><B>Bookings</B></FONT></TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white"><B>PK</B> BookingID : INT<BR ALIGN="LEFT"/><B>FK</B> CustomerID : VARCHAR(20)<BR ALIGN="LEFT"/><B>FK</B> EmployeeID : INT (optional)<BR ALIGN="LEFT"/>BookingDate : DATE<BR ALIGN="LEFT"/>TableNumber : INT<BR ALIGN="LEFT"/><B>UQ</B> BookingDate + TableNumber</TD></TR></TABLE>>];
+ Orders [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" COLOR="#c4d7cb" CELLPADDING="8"><TR><TD BGCOLOR="#244c3b"><FONT COLOR="white"><B>Orders</B></FONT></TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white"><B>PK</B> OrderID : VARCHAR(20)<BR ALIGN="LEFT"/><B>FK</B> CustomerID : VARCHAR(20)<BR ALIGN="LEFT"/><B>FK</B> MenuID : INT<BR ALIGN="LEFT"/><B>FK</B> BookingID : INT (optional)<BR ALIGN="LEFT"/>OrderDate, DeliveryDate : DATE<BR ALIGN="LEFT"/>Quantity : INT<BR ALIGN="LEFT"/>DeliveryCost : DECIMAL(18,2)</TD></TR></TABLE>>];
+ Details [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" COLOR="#c4d7cb" CELLPADDING="8"><TR><TD BGCOLOR="#244c3b"><FONT COLOR="white"><B>OrderDetails</B></FONT></TD></TR><TR><TD ALIGN="LEFT" BGCOLOR="white"><B>PK</B> SourceRowNumber : INT<BR ALIGN="LEFT"/><B>FK</B> OrderID : VARCHAR(20)<BR ALIGN="LEFT"/>PostalCodeOriginal : VARCHAR(100)<BR ALIGN="LEFT"/>Cost, Sales : DECIMAL(18,3)<BR ALIGN="LEFT"/>Discount : DECIMAL(18,2)</TD></TR></TABLE>>];
+ {rank=same; Customers;Employees; Menu}
+ Customers -> Bookings [label="1 : many"];
+ Employees -> Bookings [label="0/1 : many",arrowtail=otee];
+ Customers -> Orders [label="1 : many"];
+ Menu -> Orders [label="1 : many"];
+ Bookings -> Orders [label="0/1 : many",arrowtail=otee];
+ Orders -> Details [label="1 : many"];
+}

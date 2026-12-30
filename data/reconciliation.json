@@ -1,0 +1,17 @@
+{
+  "source_rows": 21000,
+  "customers": 1000,
+  "menus": 72,
+  "distinct_orders": 1000,
+  "rows_per_order_distribution": {
+    "21": 1000
+  },
+  "source_sales": "4631847.030",
+  "source_cost": "3087898.020",
+  "gross_margin_proxy": "1543949.010",
+  "max_order_quantity": 3,
+  "order_header_quantity_sum": 2125,
+  "source_row_quantity_sum": 44625,
+  "delivery_before_order_distinct_orders": 446,
+  "delivery_before_order_source_rows": 9366
+}
